@@ -1,0 +1,12 @@
+services:
+  chai360:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      TZ: Asia/Kolkata
+    volumes:
+      - chai360-data:/app/data
+    restart: unless-stopped
+volumes:
+  chai360-data:

@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+__pycache__/
+*.pyc
+target/
+.idea/
+.vscode/
+data/
+next-env.d.ts
+*.tsbuildinfo
